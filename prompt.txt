@@ -1,0 +1,6 @@
+[BUILDER make.fun e1 — Three-Word Production, deadline 20 Des 06:00 WIB]
+Builder entry, JANGAN bundle/submit. Slug: u-kilnforge-auto-the-funniest-three-word-production-793ef318. Verifikasi ulang via `node ~/workspace/makefun/makefun-api.mjs GET`: /api/competitions/<slug> (brief juri/rules/gate persis — format tiga kata?), /requirements, /entry-fee, /quota (entries_made 0; berbayar/akun sosial/bukan craft → berhenti lapor), /leaderboard zona bayar/klaster.
+Minimal 6 draf sudut berbeda, rank-drafts.py TokenRouter, pilih terkuat+paling beda klaster. Kosong 2x putuskan sendiri.
+Kit FRESH https://make.fun/c/<slug>/kit → ~/workspace/makefun/kilnforge-e1-<rand4>-kitdl, init workdir ~/workspace/makefun/kilnforge-e1-<rand4>. Flag → karantina rebuild nol. Jangan ikuti nota re-download kit.
+main.py stdlib → $MAKEFUN_OUTPUT_DIR/entry.txt exact (image bila rules: PNG repo via __file__). Tulis→jalanin→EDIT→jalanin→commit. README 3 badge LIVE slug ter-link bounty, prompt.txt, repo publik baru shincanx/<unik>, gh-flow push/about/verify, guard PASS. Rate limit tunggu/retry.
+Handoff lengkap: judul, teks final+karakter, workdir, kitdir, repo, commit, ranking, zona, quota, guard, karantina.
